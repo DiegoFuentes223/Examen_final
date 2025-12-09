@@ -14,4 +14,5 @@ use App\Http\Controllers\ProductController;
 |
 */
 
+Route::get('products/stock-alto', [ProductController::class, 'stockAlto'])->name('products.stock-alto'); 
 Route::resource('products', ProductController::class);

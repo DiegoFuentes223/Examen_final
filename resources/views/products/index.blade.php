@@ -14,6 +14,31 @@
             border-bottom: 2px solid #007bff;
             padding-bottom: 10px;
         }
+        .btn-action {
+            text-decoration: none;
+            color: #fff;
+            padding: 10px 15px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-right: 10px; 
+            margin-bottom: 20px;
+            transition: background-color 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-create {
+            background-color: #28a745;
+        }
+        .btn-create:hover {
+            background-color: #1e7e34;
+        }
+        .btn-filter {
+            background-color: #007bff; 
+            color: white;
+        }
+        .btn-filter:hover {
+            background-color: #0056b3;
+        }
         table {
             width: 100%;
             border-collapse: collapse;
@@ -34,25 +59,18 @@
         tr:hover {
             background-color: #f1f1f1;
         }
-        a {
-            text-decoration: none;
-            color: #fff;
-            background-color: #28a745;
-            padding: 10px 15px;
-            border-radius: 5px;
-            display: inline-block;
-            margin-bottom: 20px;
-            transition: background-color 0.3s ease;
-        }
-        a:hover {
-            background-color: #1e7e34;
-        }
     </style>
 </head>
 <body>
     <h1>Productos</h1>
     
-    <a href="{{ route('products.create') }}">Crear Nuevo Producto</a>
+    <div class="actions">
+        <a href="{{ route('products.create') }}" class="btn-action btn-create">Crear Nuevo Producto</a>
+
+        <a href="{{ route('products.stock-alto') }}" class="btn-action btn-filter">
+            Filtrar Stock Alto (> 5)
+        </a>
+    </div>
     
     <table border="1">
         <thead>

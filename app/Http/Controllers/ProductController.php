@@ -28,7 +28,6 @@ class ProductController extends Controller
      */
     public function store(Request $request)
     {
-        // Validación básica (opcional, pero recomendada)
         $request->validate([
             'nombre' => 'required|string|max:255',
             'precio' => 'required|numeric',
@@ -43,6 +42,11 @@ class ProductController extends Controller
     /**
      * Display the specified resource.
      */
+    public function stockAlto()
+    {
+        $products = Product::where('stock', '>', 5)->get(); 
+        return view('products.stock-alto', compact('products')); 
+    }
     public function show(string $id)
     {
         //
