@@ -33,7 +33,7 @@
             margin-top: 5px;
             border: 1px solid #ccc;
             border-radius: 4px;
-            box-sizing: border-box; /* Asegura que padding no afecte el ancho total */
+            box-sizing: border-box;
         }
         button {
             padding: 10px 15px;
@@ -53,7 +53,7 @@
         .btn-volver {
             background-color: #6c757d;
             color: white;
-            text-decoration: none; /* Para el enlace */
+            text-decoration: none; 
             padding: 10px 15px;
             border-radius: 5px;
             display: inline-block;
@@ -89,7 +89,6 @@
         
         <div class="actions">
             <button type="submit" class="btn-guardar">Guardar</button>
-            {{-- Nuevo botón de Volver usando la ruta products.index --}}
             <a href="{{ route('products.index') }}" class="btn-volver">Volver</a>
         </div>
     </form>
